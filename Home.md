@@ -8,3 +8,10 @@ a) TABERNACLE   b)  J$JSAUCER  c)  Scroll   d)  J$JSAUCER-SCROLL   which  is  in
 
 
 
+
+
+Note:  The  features   and  advantages  are   hidden  from  illegal  hackers
+
+from   copying  it's  features  and  implementing  it ...
+
+Note:  This  part  of   Tutorial  is  not  opensource...
